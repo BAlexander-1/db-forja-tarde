@@ -1,0 +1,24 @@
+// Active: 1774550326843@@4bryanby_db_user@null@aula
+db("Aula").collection("personagens").find({
+   nome: "zoro", 
+});
+
+
+
+
+
+db("aula").collection("personegens").find({
+    idade: 21,
+});
+
+
+
+
+
+db("Aula")
+.collections("personegens")
+.find({
+    idade: {
+        $gt: 21,
+    },
+});

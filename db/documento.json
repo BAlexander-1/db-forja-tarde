@@ -1,0 +1,16 @@
+[
+{
+ "Nome": "Marco",
+ "Idade": 27,
+ "endereco": [{
+ "rua": "Rua dos Bobos",
+ "numero": 0,
+ "cep": 123456789
+}],
+"endereco_id": "id"
+},
+{
+"nome": "Ismael",
+"Idade": 16
+}
+]
